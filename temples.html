@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filtered Temples</title>
+    <meta name="description" content="Temple Album — collection of temple photos.">
+    <meta name="author" content="Harry Quimbay">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Temple Album</h1>
+
+<!-- Menu Toggle (mobile only) -->
+        <button class="menu-toggle">☰ Menu</button>
+
+        <nav>
+            <ul>
+                <li><button id="home">Home</button></li>
+                <li><button id="old">Old</button></li>
+                <li><button id="new">New</button></li>
+                <li><button id="large">Large</button></li>
+                <li><button id="small">Small</button></li>
+            </ul>
+        </nav>
+    </header>
+
+<main id="temple-cards">
+    <!-- JavaScript will generate the cards here -->
+</main>
+
+<footer>
+    <p>&copy; <span id="year"></span> | Last Modified: <span id="lastModified"></span></p>
+</footer>
+
+<!-- Scripts -->
+<script>
+    // Mobile menu toggle
+    document.addEventListener("DOMContentLoaded", () => {
+        const toggleBtn = document.querySelector(".menu-toggle");
+        const navMenu = document.querySelector("nav ul");
+
+    toggleBtn.addEventListener("click", () => {
+        navMenu.classList.toggle("show");
+        });
+    });
+</script>
+<script src="scripts/scripts.js"></script>
+</body>
+</html>
